@@ -25,14 +25,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Proyecto-Sello-1F6FEB?style=flat-square" alt="Proyecto Sello" />
-  <img src="https://img.shields.io/badge/Semestre-2027--1-1F2937?style=flat-square" alt="Semestre 2027-1" />
-</p>
-
-<p align="center">
+<!-- Ajusta nombre y versión a las tecnologías de tu proyecto (https://shields.io). -->
+  <img src="https://img.shields.io/badge/Angular-22-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular 22" />
+  <img src="https://img.shields.io/badge/Spring_Boot-4.0-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 4.0" />
+  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL 17" />
+  <img src="https://img.shields.io/badge/Seguridad-Keycloak_26-1F2937?style=flat-square&logo=keycloak&logoColor=white" alt="Seguridad Keycloak 26" />
   <a href="https://github.com/upeu271/271siglacurso-corp-proyecto/actions/workflows/deploy.yml"><img src="https://github.com/upeu271/271siglacurso-corp-proyecto/actions/workflows/deploy.yml/badge.svg" alt="Publicación del sitio" /></a>
-  &nbsp;
-  <a href="https://upeu271.github.io/271siglacurso-corp-proyecto/"><b>Sitio del proyecto</b></a>
 </p>
 
 <p align="center">
@@ -42,7 +41,8 @@
   <a href="#arquitectura">Arquitectura</a> &nbsp;·&nbsp;
   <a href="#instalación">Instalación</a> &nbsp;·&nbsp;
   <a href="#entregables">Entregables</a> &nbsp;·&nbsp;
-  <a href="#equipo">Equipo</a>
+  <a href="#equipo">Equipo</a> &nbsp;·&nbsp;
+  <a href="https://upeu271.github.io/271siglacurso-corp-proyecto/"><b>Sitio del proyecto</b></a>
 </p>
 
 ---
