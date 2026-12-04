@@ -219,12 +219,12 @@ cd {{CARPETA_FRONTEND}}
 
 ## Entregables
 
-| Entregable | Documento | Evidencia |
-|---|---|---|
-| Brief técnico | [Ver documento](docs/proyecto-sello/brief.md) | {{ENLACE_EVIDENCIA}} |
-| Producto de la Unidad I | [Ver documento](docs/proyecto-sello/u1-producto.md) | {{ENLACE_EVIDENCIA}} |
-| Producto de la Unidad II | [Ver documento](docs/proyecto-sello/u2-producto.md) | {{ENLACE_EVIDENCIA}} |
-| Producto final (Unidad III) | [Ver documento](docs/proyecto-sello/u3-producto.md) | {{ENLACE_EVIDENCIA}} |
+| Entregable | Documento |
+|---|---|
+| Brief técnico | [Ver documento](docs/proyecto-sello/brief.md) |
+| Producto de la Unidad I | [Ver documento](docs/proyecto-sello/u1-producto.md) |
+| Producto de la Unidad II | [Ver documento](docs/proyecto-sello/u2-producto.md) |
+| Producto final (Unidad III) | [Ver documento](docs/proyecto-sello/u3-producto.md) |
 
 ---
 
