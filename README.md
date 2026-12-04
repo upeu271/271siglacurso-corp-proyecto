@@ -1,116 +1,261 @@
-# 271siglacurso
+<!-- Logo: guarda la imagen en docs/assets/logo.png y quita este comentario.
+<p align="center">
+  <img src="docs/assets/logo.png" alt="{{PROYECTO}}" width="300" />
+</p>
+-->
 
-{{DESCRIPCION_CORTA}} Repositorio del curso **{{CURSO}}**, con Proyecto Sello.
+<h1 align="center">{{PROYECTO}}</h1>
 
-## Documentación
+<!-- Ejemplo: Plataforma distribuida de pedidos y pagos<br />para comercio electrónico -->
+<h3 align="center">Plataforma de {{QUE_GESTIONA}}<br />para {{TIPO_DE_ORGANIZACION}}</h3>
 
-Sitio: https://upeu271.github.io/271siglacurso-corp-proyecto/
+<p align="center">Proyecto Sello del curso {{CURSO}}</p>
 
-## Estructura del repositorio
+<!-- Iconos de tus tecnologías (catálogo: https://devicon.dev). Quita este comentario y deja los que uses.
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="Java" height="40" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" height="40" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="Docker" height="40" />
+</p>
+-->
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Proyecto-Sello-1F6FEB?style=flat-square" alt="Proyecto Sello" />
+  <img src="https://img.shields.io/badge/Semestre-2027--1-1F2937?style=flat-square" alt="Semestre 2027-1" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/upeu271/271siglacurso-corp-proyecto/actions/workflows/deploy.yml"><img src="https://github.com/upeu271/271siglacurso-corp-proyecto/actions/workflows/deploy.yml/badge.svg" alt="Publicación del sitio" /></a>
+  &nbsp;
+  <a href="https://upeu271.github.io/271siglacurso-corp-proyecto/"><b>Sitio del proyecto</b></a>
+</p>
+
+<p align="center">
+  <a href="#descripción-general">Descripción</a> &nbsp;·&nbsp;
+  <a href="#módulos-principales">Módulos</a> &nbsp;·&nbsp;
+  <a href="#roles-y-permisos">Roles</a> &nbsp;·&nbsp;
+  <a href="#arquitectura">Arquitectura</a> &nbsp;·&nbsp;
+  <a href="#instalación">Instalación</a> &nbsp;·&nbsp;
+  <a href="#equipo">Equipo</a> &nbsp;·&nbsp;
+  <a href="#entregables">Entregables</a>
+</p>
+
+---
+
+## Descripción general
+
+**{{PROYECTO}}** es {{QUE_ES_Y_PARA_QUIEN}}:
+
+- **{{AREA_1}}:** {{QUE_RESUELVE_1}}.
+- **{{AREA_2}}:** {{QUE_RESUELVE_2}}.
+- **{{AREA_3}}:** {{QUE_RESUELVE_3}}.
+
+<table>
+  <tr>
+    <td align="center" width="25%"><b>{{CIFRA_1}}</b><br /><sub>{{QUE_MIDE_1}}</sub></td>
+    <td align="center" width="25%"><b>{{CIFRA_2}}</b><br /><sub>{{QUE_MIDE_2}}</sub></td>
+    <td align="center" width="25%"><b>{{CIFRA_3}}</b><br /><sub>{{QUE_MIDE_3}}</sub></td>
+    <td align="center" width="25%"><b>{{CIFRA_4}}</b><br /><sub>{{QUE_MIDE_4}}</sub></td>
+  </tr>
+</table>
+
+---
+
+## Módulos principales
+
+| # | Módulo | Qué hace | Estado |
+|:---:|---|---|:---:|
+| 1 | **{{MODULO_1}}** | {{FUNCION_1}} | ⬜ |
+| 2 | **{{MODULO_2}}** | {{FUNCION_2}} | ⬜ |
+| 3 | **{{MODULO_3}}** | {{FUNCION_3}} | ⬜ |
+| 4 | **Seguridad** | Inicio de sesión, roles y permisos | ⬜ |
+
+<sub>⬜ Pendiente &nbsp;·&nbsp; 🟨 En desarrollo &nbsp;·&nbsp; ✅ Terminado</sub>
+
+---
+
+## Roles y permisos
+
+| Rol | Usuario de prueba | Accede a |
+|---|---|---|
+| **{{ROL_1}}** | `{{USUARIO_PRUEBA_1}}` | {{PERMISOS_1}} |
+| **{{ROL_2}}** | `{{USUARIO_PRUEBA_2}}` | {{PERMISOS_2}} |
+
+> Clave de los usuarios de prueba: `{{CLAVE_DE_PRUEBA}}`. Nunca publiques claves reales ni datos de personas reales.
+
+---
+
+## Arquitectura
+
+```mermaid
+flowchart LR
+    F["{{CLIENTE}}"] -->|HTTP| B["{{SERVICIO}}"]
+    B --> D[("{{DATOS}}")]
+```
+
+<details open>
+<summary><b>Estructura del proyecto</b></summary>
+<br />
 
 ```text
 .
 |-- .github/workflows/   publica el sitio en GitHub Pages
 |-- docs/
 |   |-- index.md         página principal del curso
-|   |-- silabo.md
+|   |-- silabo_*.md      sílabos del curso
 |   |-- proyecto-sello/  guía, brief, productos U1-U3 y matriz
 |   `-- sesiones/        S1 a S16
 |-- overrides/
 `-- mkdocs.yml
 ```
 
-## Requisitos
+</details>
 
-- {{REQUISITO}}
+<details>
+<summary><b>Tecnologías</b></summary>
+<br />
 
-## Arranque rápido en DEV
+| Capa | Tecnología |
+|---|---|
+| {{CAPA_1}} | {{TECNOLOGIA_1}} |
+| {{CAPA_2}} | {{TECNOLOGIA_2}} |
+
+</details>
+
+---
+
+## Instalación
+
+### Requisitos previos
+
+- {{REQUISITO_1}}
+- {{REQUISITO_2}}
+
+> Orden de arranque: **base de datos → backend → frontend**.
+
+### 1. Clonar el repositorio
 
 ```powershell
-{{COMANDO}}
+git clone https://github.com/upeu271/271siglacurso-corp-proyecto.git
+cd 271siglacurso-corp-proyecto
 ```
 
-## Repositorios del periodo 2027-1
+### 2. Base de datos
 
-| Repositorio | Cuándo usarlo |
+<details>
+<summary><b>Ver pasos de la base de datos</b></summary>
+<br />
+
+1. Levanta o conéctate a la base de datos: {{COMO_CONECTARSE}}.
+2. Ejecuta el script `{{RUTA_SCRIPT}}`.
+3. Comprueba: {{COMO_SE_VERIFICA}}.
+
+> ⚠️ Indica aquí si el script borra datos al volver a ejecutarse.
+
+</details>
+
+### 3. Backend
+
+<details>
+<summary><b>Ver pasos del backend</b></summary>
+<br />
+
+```powershell
+cd {{CARPETA_BACKEND}}
+{{COMANDO_BACKEND}}
+```
+
+- Queda disponible en **{{URL_BACKEND}}**.
+
+| Variable de entorno | Uso |
 |---|---|
-| [`271siglacurso-corp-proyecto`](https://github.com/upeu271/271siglacurso-corp-proyecto) | Proyecto sello: un repositorio por curso. Cambia `siglacurso` por la sigla del curso (`271dist`). |
-| [`271ciclo3-corp-bomstart`](https://github.com/upeu271/271ciclo3-corp-bomstart) | Proyecto integrador: REQ + BD1 + LP1 en un solo repositorio. |
-| [`271ciclo4-corp-bomerp`](https://github.com/upeu271/271ciclo4-corp-bomerp) | Proyecto integrador: ADS + BD2 + LP2 en un solo repositorio. |
+| `{{VARIABLE}}` | {{PARA_QUE_SIRVE}} |
 
-## Nombre de los repositorios
+</details>
 
-```text
-Docente:  <periodo><ciclo o sigla>-corp-<proyecto>
-Alumno:   <periodo><ciclo o sigla>-<campus>-<proyecto>
+### 4. Frontend
+
+<details>
+<summary><b>Ver pasos del frontend</b></summary>
+<br />
+
+```powershell
+cd {{CARPETA_FRONTEND}}
+{{COMANDO_FRONTEND}}
 ```
 
-| Parte | Qué es | Ejemplos |
+- Abre **{{URL_FRONTEND}}**.
+
+</details>
+
+---
+
+## Capturas del sistema
+
+<!-- Guarda las capturas en docs/assets/ y reemplaza las direcciones de las imágenes. -->
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://placehold.co/600x340?text=Captura+1" alt="{{PANTALLA_1}}" width="100%" /><br />
+      <sub><b>{{PANTALLA_1}}</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://placehold.co/600x340?text=Captura+2" alt="{{PANTALLA_2}}" width="100%" /><br />
+      <sub><b>{{PANTALLA_2}}</b></sub>
+    </td>
+  </tr>
+</table>
+
+**Video de demostración:** {{ENLACE_VIDEO}}
+
+---
+
+## Entregables
+
+| Entregable | Documento | Evidencia |
 |---|---|---|
-| `<periodo>` | Año con 2 dígitos y semestre | `271` = 2027-1 |
-| `<ciclo o sigla>` | `ciclo3` o `ciclo4` si es proyecto integrador; la sigla del curso si es proyecto sello | `ciclo4`, `dist` |
-| `corp` / `<campus>` | El segundo tramo dice de quién es: `corp` (corporativo) es el repo del docente: un solo material para Lima, Juliaca y Tarapoto, que sirve de plantilla; el campus (`lim`, `jul`, `tpp`) es de un grupo | `corp`, `jul`, `lim`, `tpp` |
-| `<proyecto>` | Nombre del proyecto, en minúsculas | `bomerp`, `kerp` |
+| Brief técnico | [Ver documento](docs/proyecto-sello/brief.md) | {{ENLACE_EVIDENCIA}} |
+| Producto de la Unidad I | [Ver documento](docs/proyecto-sello/u1-producto.md) | {{ENLACE_EVIDENCIA}} |
+| Producto de la Unidad II | [Ver documento](docs/proyecto-sello/u2-producto.md) | {{ENLACE_EVIDENCIA}} |
+| Producto final (Unidad III) | [Ver documento](docs/proyecto-sello/u3-producto.md) | {{ENLACE_EVIDENCIA}} |
 
-| Quién | Ejemplo |
-|---|---|
-| Docente | `271ciclo4-corp-bomerp` |
-| Alumno | `271ciclo4-jul-kerp` |
+---
 
-La organización del periodo es `upeu<periodo>` (`upeu271`). La sección y el número de grupo van en los topics del repositorio (`seccion-g1`, `grupo-<numero>-<nombre-proyecto>`).
+## Equipo
 
-## Cómo crear el repositorio
+<!-- Reemplaza "ghost" por el usuario de GitHub de cada integrante (foto y enlace). -->
 
-### Docente
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="200">
+      <a href="https://github.com/ghost">
+        <img src="https://github.com/ghost.png?size=100" width="90" alt="{{INTEGRANTE_1}}" /><br />
+        <sub><b>{{INTEGRANTE_1}}</b></sub>
+      </a><br />
+      <sub>@{{USUARIO_1}}</sub>
+    </td>
+    <td align="center" width="200">
+      <a href="https://github.com/ghost">
+        <img src="https://github.com/ghost.png?size=100" width="90" alt="{{INTEGRANTE_2}}" /><br />
+        <sub><b>{{INTEGRANTE_2}}</b></sub>
+      </a><br />
+      <sub>@{{USUARIO_2}}</sub>
+    </td>
+    <td align="center" width="200">
+      <a href="https://github.com/ghost">
+        <img src="https://github.com/ghost.png?size=100" width="90" alt="{{INTEGRANTE_3}}" /><br />
+        <sub><b>{{INTEGRANTE_3}}</b></sub>
+      </a><br />
+      <sub>@{{USUARIO_3}}</sub>
+    </td>
+  </tr>
+</table>
+</div>
 
-El repositorio `corp` es un solo material para Lima, Juliaca y Tarapoto, y es la plantilla de los grupos.
+---
 
-1. En la organización `upeu271`, el repositorio se llama `271<sigla>-corp-<proyecto>` (ejemplo: `271dist-corp-pagatu`).
-2. En *Settings → General*, marca **Template repository**.
-3. En `mkdocs.yml`, revisa `site_name`, `site_url` y `repo_url`.
-4. Da acceso a los docentes de las sedes con un equipo de la organización; cada cambio entra por *pull request*.
-
-### Estudiante
-
-Un repositorio por grupo.
-
-1. Abre el repositorio `corp` del docente y elige **Use this template → Create a new repository**.
-2. Ponle de nombre `271<sigla>-<campus>-<proyecto>` (ejemplo: `271dist-jul-kerp`). Campus: `lim`, `jul` o `tpp`. El proyecto va en minúsculas y sin espacios.
-3. Créalo en la cuenta de un integrante del grupo, como público, y agrega a los demás en *Settings → Collaborators*.
-4. En `mkdocs.yml`, cambia `site_name` por el nombre de tu proyecto, y `site_url` y `repo_url` por los de tu repositorio:
-
-    ```yaml
-    site_name: "KERP"
-    site_url: "https://<usuario>.github.io/271dist-jul-kerp/"
-    repo_url: "https://github.com/<usuario>/271dist-jul-kerp"
-    ```
-
-5. Agrega los topics del repositorio (en la portada, junto a *About*), con los datos de tu grupo:
-
-    ```text
-    campus-juliaca
-    semestre-2027-1
-    linea-software
-    tipo-ps
-    <sigla>
-    seccion-g1
-    grupo-<numero>-<nombre-proyecto>
-    ```
-
-6. Sube tus cambios a `main`. Cuando termine la acción en *Actions*, activa *Settings → Pages* sobre la rama `gh-pages`.
-7. Entrega a tu docente el enlace del repositorio y el del sitio.
-
-## Cómo usar la plantilla
-
-1. Copia esta carpeta y renómbrala como tu repositorio.
-2. Busca `{{` en todo el proyecto y reemplaza cada marcador. Los que se repiten (curso, unidades, productos) se reemplazan con "reemplazar en todos los archivos".
-3. Renombra los archivos `S0N_Tema.md` con el tema real y actualiza `mkdocs.yml`.
-4. Borra los comentarios `<!-- ... -->` cuando ya no los necesites (no se ven en el sitio).
-5. Prueba el sitio con `mkdocs serve`.
-
-La evaluación de la Unidad I está en S5. Si tu sílabo la pone en S6, intercambia los archivos y ajusta `mkdocs.yml`.
-
-## Sílabos
-
-- `silabo_<sigla>_2026_2.md`: vigente y publicado.
-- `silabo_<sigla>_2027_1.md`: borrador en revisión. Está en `.gitignore` y fuera del menú. Al aprobarse: quita el aviso del archivo, borra la línea del `.gitignore` y descomenta su entrada en `mkdocs.yml`.
+<p align="center"><sub>¿Vas a crear tu repositorio? Sigue la <a href="PLANTILLA.md">guía de la plantilla</a>.</sub></p>
