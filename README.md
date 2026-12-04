@@ -11,15 +11,18 @@
 
 <p align="center">Proyecto Sello del curso {{CURSO}}</p>
 
-<!-- Iconos de tus tecnologías (catálogo: https://devicon.dev). Quita este comentario y deja los que uses.
+<!-- Iconos de ejemplo: deja solo las tecnologías de tu proyecto (catálogo: https://devicon.dev). -->
 <p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/angular/angular-original.svg" alt="Angular" height="40" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="Java" height="40" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" alt="Spring Boot" height="40" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="40" />
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="Docker" height="40" />
 </p>
--->
 
 <p align="center">
   <img src="https://img.shields.io/badge/Proyecto-Sello-1F6FEB?style=flat-square" alt="Proyecto Sello" />
@@ -38,8 +41,8 @@
   <a href="#roles-y-permisos">Roles</a> &nbsp;·&nbsp;
   <a href="#arquitectura">Arquitectura</a> &nbsp;·&nbsp;
   <a href="#instalación">Instalación</a> &nbsp;·&nbsp;
-  <a href="#equipo">Equipo</a> &nbsp;·&nbsp;
-  <a href="#entregables">Entregables</a>
+  <a href="#entregables">Entregables</a> &nbsp;·&nbsp;
+  <a href="#equipo">Equipo</a>
 </p>
 
 ---
