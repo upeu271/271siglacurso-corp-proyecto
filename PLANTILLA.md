@@ -2,7 +2,7 @@
 
 Para docentes y grupos. El [README](README.md) es la presentación del proyecto que entrega cada grupo: se completa con el proyecto propio y no lleva instrucciones.
 
-Antes de entregar, en el `README.md`: reemplaza todos los marcadores `{{ }}`, agrega logo y capturas, y cambia `upeu271/271siglacurso-corp-proyecto` por tu repositorio en la insignia, el enlace al sitio y el `git clone`.
+Antes de entregar, en el `README.md`: reemplaza todos los marcadores `{{ }}`, agrega logo y capturas, y cambia `upeu271/271siglacurso-corp-proyecto` por tu repositorio en la insignia, el enlace **Documentación** y el `git clone`. En **Demo** va la dirección de la demo en producción (`{{URL_PRODUCCION}}`).
 
 ## Nombre de los repositorios
 

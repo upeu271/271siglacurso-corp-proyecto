@@ -42,7 +42,8 @@
   <a href="#instalación">Instalación</a> &nbsp;·&nbsp;
   <a href="#entregables">Entregables</a> &nbsp;·&nbsp;
   <a href="#equipo">Equipo</a> &nbsp;·&nbsp;
-  <a href="https://upeu271.github.io/271siglacurso-corp-proyecto/"><b>Sitio del proyecto</b></a>
+  <a href="https://upeu271.github.io/271siglacurso-corp-proyecto/">Documentación</a> &nbsp;·&nbsp;
+  <a href="{{URL_PRODUCCION}}">Demo</a>
 </p>
 
 ---
