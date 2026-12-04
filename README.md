@@ -15,11 +15,13 @@
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/angular/angular-original.svg" alt="Angular" height="40" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="Java" height="40" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" alt="Spring Boot" height="40" />
   &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="Java" height="40" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="40" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/keycloak" alt="Keycloak" height="40" />
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="Docker" height="40" />
 </p>
@@ -31,6 +33,7 @@
   <img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
   <img src="https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL 17" />
   <img src="https://img.shields.io/badge/Seguridad-Keycloak_26-1F2937?style=flat-square&logo=keycloak&logoColor=white" alt="Seguridad Keycloak 26" />
+  <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <a href="https://github.com/upeu271/271siglacurso-corp-proyecto/actions/workflows/deploy.yml"><img src="https://github.com/upeu271/271siglacurso-corp-proyecto/actions/workflows/deploy.yml/badge.svg" alt="Publicación del sitio" /></a>
 </p>
 
@@ -219,12 +222,12 @@ cd {{CARPETA_FRONTEND}}
 
 ## Entregables
 
-| Entregable | Documento |
-|---|---|
-| Brief técnico | [Ver documento](docs/proyecto-sello/brief.md) |
-| Producto de la Unidad I | [Ver documento](docs/proyecto-sello/u1-producto.md) |
-| Producto de la Unidad II | [Ver documento](docs/proyecto-sello/u2-producto.md) |
-| Producto final (Unidad III) | [Ver documento](docs/proyecto-sello/u3-producto.md) |
+| Entregable | Descripción | Documento |
+|---|---|---|
+| Brief técnico | {{DESCRIPCION_BRIEF}} | [Ver documento](docs/proyecto-sello/brief.md) |
+| Producto de la Unidad I | {{DESCRIPCION_U1}} | [Ver documento](docs/proyecto-sello/u1-producto.md) |
+| Producto de la Unidad II | {{DESCRIPCION_U2}} | [Ver documento](docs/proyecto-sello/u2-producto.md) |
+| Producto final (Unidad III) | {{DESCRIPCION_FINAL}} | [Ver documento](docs/proyecto-sello/u3-producto.md) |
 
 ---
 
