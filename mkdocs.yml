@@ -42,7 +42,8 @@ theme:
   custom_dir: overrides
   language: es
   features:
-    - navigation.tabs
+    - navigation.instant
+    - navigation.tracking
     - navigation.top
     - content.code.copy
 
