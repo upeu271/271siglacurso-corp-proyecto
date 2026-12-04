@@ -98,9 +98,21 @@
 
 ```mermaid
 flowchart LR
-    F["{{CLIENTE}}"] -->|HTTP| B["{{SERVICIO}}"]
+    F["{{CLIENTE}}"] -->|HTTP + JWT| B["{{SERVICIO}}"]
+    F -->|inicio de sesión| K["Keycloak"]
+    B -->|valida el token| K
+    K --> P[("PostgreSQL<br/>de Keycloak")]
     B --> D[("{{DATOS}}")]
 ```
+
+{{ESTILO_DE_ARQUITECTURA}} con {{TECNOLOGIAS}}, con persistencia en {{BASE_DE_DATOS}}.
+
+| Módulo | Responsable | Tipo | Transacción cabecera → detalle |
+|---|---|:---:|---|
+| `{{modulo_1}}` | {{RESPONSABLE_1}} | Transaccional | `{{Cabecera_1}}` → `{{Detalle_1}}` |
+| `{{modulo_2}}` | {{RESPONSABLE_2}} | Transaccional | `{{Cabecera_2}}` → `{{Detalle_2}}` |
+| `{{modulo_3}}` | {{RESPONSABLE_3}} | Transaccional | `{{Cabecera_3}}` → `{{Detalle_3}}` |
+| `{{modulo_maestro}}` | Común | Maestro | `{{Entidad_A}}`, `{{Entidad_B}}` |
 
 <details open>
 <summary><b>Estructura del proyecto</b></summary>
@@ -128,6 +140,7 @@ flowchart LR
 |---|---|
 | {{CAPA_1}} | {{TECNOLOGIA_1}} |
 | {{CAPA_2}} | {{TECNOLOGIA_2}} |
+| Seguridad | Keycloak 26, con su propia base PostgreSQL 17 |
 
 </details>
 
