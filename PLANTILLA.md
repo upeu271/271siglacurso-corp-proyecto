@@ -27,10 +27,11 @@ Alumno:   <periodo><ciclo o sigla>-<campus>-<proyecto>
 | `corp` / `<campus>` | El segundo tramo dice de quién es: `corp` (corporativo) es el repo del docente: un solo material para Lima, Juliaca y Tarapoto, que sirve de plantilla; el campus (`lim`, `jul`, `tpp`) es de un grupo | `corp`, `jul`, `lim`, `tpp` |
 | `<proyecto>` | Nombre del proyecto, en minúsculas | `bomerp`, `kerp` |
 
-| Quién | Ejemplo |
-|---|---|
-| Docente | `271ciclo4-corp-bomerp` |
-| Alumno | `271ciclo4-jul-kerp` |
+| Tipo de proyecto | Docente | Alumno |
+|---|---|---|
+| Integrador, ciclo 3 | `271ciclo3-corp-bomstart` | `271ciclo3-jul-kerp` |
+| Integrador, ciclo 4 | `271ciclo4-corp-bomerp` | `271ciclo4-jul-kerp` |
+| Sello (un curso) | `271dist-corp-pagatu` | `271dist-jul-kerp` |
 
 La organización del periodo es `upeu<periodo>` (`upeu271`). La sección y el número de grupo van en los topics del repositorio (`seccion-g1`, `grupo-<numero>-<nombre-proyecto>`).
 
