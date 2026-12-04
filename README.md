@@ -9,7 +9,7 @@
 <!-- Ejemplo: Plataforma distribuida de pedidos y pagos<br />para comercio electrónico -->
 <h3 align="center">Plataforma de {{QUE_GESTIONA}}<br />para {{TIPO_DE_ORGANIZACION}}</h3>
 
-<p align="center">Proyecto Sello del curso {{CURSO}}</p>
+<p align="center">Proyecto Sello del curso {{CURSO}}<br />Docente: {{DOCENTE}}</p>
 
 <!-- Iconos de ejemplo: deja solo las tecnologías de tu proyecto (catálogo: https://devicon.dev). -->
 <p align="center">
@@ -233,6 +233,8 @@ cd {{CARPETA_FRONTEND}}
 
 ## Equipo
 
+### Equipo de desarrollo
+
 <!-- Reemplaza "ghost" por el usuario de GitHub de cada integrante (foto y enlace). -->
 
 <div align="center">
@@ -262,6 +264,17 @@ cd {{CARPETA_FRONTEND}}
   </tr>
 </table>
 </div>
+
+### Product Owner, patrocinador y stakeholders
+
+| Rol | Nombre | Organización o cargo | Participación |
+|---|---|---|---|
+| **Product Owner** | {{PRODUCT_OWNER}} | {{ORGANIZACION}} | Prioriza las funciones y acepta los entregables |
+| **Patrocinador** | {{PATROCINADOR}} | {{ORGANIZACION}} | Respalda el proyecto y aporta recursos |
+| **Stakeholder: usuario final** | {{USUARIO_FINAL}} | {{ORGANIZACION}} | Usa el sistema y valida que resuelva su necesidad |
+| **Stakeholder: {{OTRO_ROL}}** | {{OTRO_STAKEHOLDER}} | {{ORGANIZACION}} | {{SU_INTERES}} |
+
+<sub>Publica nombres de personas externas solo con su autorización.</sub>
 
 ---
 
